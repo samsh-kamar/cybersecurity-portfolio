@@ -46,6 +46,12 @@ Identified DNS, TCP, and HTTP protocols in the attack chain.
 - **Recommendation:** Enforce MFA/2FA, Limit login attempts, Enforce strong non-default passwords.
 - Full report: [/incidents/yummyrecipes-incident-report.md](./incidents/yummyrecipes-incident-report.md)
 
+### 6. MINEGUARD X Mini - Mine Inspection Rover
+Low-cost ESP32 Wi-Fi rover for preliminary inspection of a model mine tunnel, built with team The Sentinels and presented at the Industry-Academia Conclave 2026, NIT Jamshedpur. Features live video, three-direction obstacle sensing, relative gas-response alerts and a browser dashboard. Educational prototype, not a certified safety device.
+
+- Repo: https://github.com/samsh-kamar/mineguard-x-mini
+- Overview: [/projects/mineguard-x](./projects/mineguard-x/README.md)
+
 ## 🎓 Certifications
 
 - Google Cybersecurity Professional Certificate - **In Progress** (3/8 courses completed)
@@ -85,7 +91,7 @@ Labs are documented in this repository - most in /labs, Lab 3 (YummyRecipes) in 
 ```
 cybersecurity-portfolio/
 ├── labs/            # Hands-on lab write-ups
-├── projects/        # Personal security projects (e.g. VoxGuard)
+├── projects/        # Personal security projects (e.g. VoxGuard, MINEGUARD X)
 ├── certifications/  # Certification progress and notes
 ├── audits/          # Security audit reports
 ├── incidents/       # Incident investigation reports
